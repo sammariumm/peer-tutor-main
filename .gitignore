@@ -1,0 +1,11 @@
+# Rust build artifacts
+/target/
+
+# Lockfile (ignore for libraries)
+/Cargo.lock
+
+# Local test snapshots/artifacts
+/test_snapshots/
+
+# macOS
+.DS_Store
